@@ -1,0 +1,3 @@
+[submodule "GitCosmosTest2"]
+	path = GitCosmosTest2
+	url = https://github.com/RafaelKampa/GitCosmosTest2.git
